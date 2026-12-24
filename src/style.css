@@ -296,4 +296,30 @@ footer a:hover {
     background-color: var(--bg);
 }
 
+/* add to cart sidebar */
+.cart-container {
+    width: 400px;
+    height: 100vh;
+    background-color: var(--container);
+    position: fixed;
+    right: 0;
+    top: 0;
+    transform: translateX(100%);
+    transition: all 0.3s ease-in-out;
+}
+
+/* cancel add to cart button */
+#cancelcart-btn {
+    padding: var(--space-1);
+    color: var(--surface);
+    position: absolute;
+    top: 0;
+    right: 0;
+    cursor: pointer;
+}
+
+#cart-btn {
+    cursor: pointer;
+}
+
 

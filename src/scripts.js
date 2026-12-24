@@ -16,3 +16,17 @@ heartButtons.forEach((button) => {
         );
     });
 });
+
+const cartContainer = document.querySelector('.cart-container');
+const cancelCartBtn = document.getElementById('cancelcart-btn');
+const cartBtn = document.getElementById('cart-btn');
+
+cartBtn.addEventListener('click', () => {
+    // when click add to cart bring the sidebar into view
+    cartContainer.style.transform = "translateX(0)";
+});
+
+cancelCartBtn.addEventListener('click', () => {
+    // when click cancel add to cart push the sidebar out of view
+    cartContainer.style.transform = "translateX(100%)";
+});
