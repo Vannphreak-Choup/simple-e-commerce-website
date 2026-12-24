@@ -211,6 +211,22 @@ main {
     padding: var(--space-1);
 }
 
+.heart {
+    border: none;
+    background: none;
+    color: var(--surface);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.heart.active {
+    color: var(--accent);
+}
+
+.heart:hover {
+    transform: scale(1.1);
+}
+
 .product-name, .price {
     color: var(--surface);
 }
