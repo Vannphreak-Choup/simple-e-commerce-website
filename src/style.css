@@ -107,8 +107,30 @@ header {
 }
 
 .nav-bars a {
+    position: relative;
     color: var(--surface);
     text-decoration: none;
+    padding-bottom: 4px;
+}
+
+.nav-bars a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    /* width and height is the underline */
+    width: 100%;
+    height: 2px;
+    /* the line color */
+    background-color: var(--accent);
+    transform: scaleX(0);   /* scaleX(0) hides underline */
+    transform-origin: left; /* origin for displaying it from left to right */
+    transition: transform 0.4s ease;
+}
+
+/* when hover scaleX(1) which reveal the line */
+.nav-bars a:hover::after {
+    transform: scaleX(1);
 }
 
 main {
