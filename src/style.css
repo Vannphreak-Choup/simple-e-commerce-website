@@ -200,9 +200,26 @@ main {
 
 /* the product div inside product-grid */
 .product {
+    position: relative;
+    isolation: isolate;
     background-color: var(--container);
     border-radius: var(--radius);
     overflow: hidden;
+}
+
+/* discount in percentage  */
+.discount {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    width: 30%;
+    min-height: 30px;
+    -webkit-clip-path: polygon(0 0, 0 100%, 100% 100%, 100% 100%, 75% 0);
+    clip-path: polygon(0 0, 0 100%, 100% 100%, 100% 100%, 75% 0);
+    background: var(--accent);
+    color: var(--bg);
+    padding: var(--space-1);
 }
 
 /* the div of product-name, price */
