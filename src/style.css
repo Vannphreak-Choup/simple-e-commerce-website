@@ -313,8 +313,8 @@ footer a:hover {
     background-color: var(--bg);
 }
 
-/* add to cart sidebar */
-.cart-container {
+/* add to cart, add to favorite sidebar */
+.cart-container, .favorite-container, .notif-container {
     width: 400px;
     height: 100vh;
     background-color: var(--container);
@@ -326,17 +326,24 @@ footer a:hover {
 }
 
 /* cancel add to cart button */
-#cancelcart-btn {
-    padding: var(--space-1);
+#cancelcart-btn, #cart-btn, #cancelfav-btn, #favorite-btn, #notifications-btn, #cancelnotif-btn {
     color: var(--surface);
-    position: absolute;
-    top: 0;
-    right: 0;
     cursor: pointer;
 }
 
-#cart-btn {
-    cursor: pointer;
+/* the container header inside cart for the text and cancel btn */
+.container-header {
+    padding: var(--space-1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
+/* title in the button container */
+.btncontainer-title {
+    margin: 0 auto;
+    border-bottom: 2px solid var(--surface);
+    font-size: 24px;
+    color: var(--surface);
+}
 
