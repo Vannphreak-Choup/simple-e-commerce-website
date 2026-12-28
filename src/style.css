@@ -205,6 +205,7 @@ main {
     background-color: var(--container);
     border-radius: var(--radius);
     overflow: hidden;
+    cursor: pointer;
 }
 
 /* discount in percentage  */
