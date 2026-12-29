@@ -1,0 +1,146 @@
+[
+    {
+        "id": "home-1",
+        "name": "Chariot Silk Halter Dress",
+        "category": "women",
+        "price": 25.00,
+        "image": "./assets/women/women-dress(1).jpg",
+        "alt": "Featured product",
+        "discount": 10
+    },
+    {
+        "id": "home-2",
+        "name": "Long-Sleeve",
+        "category": "men",
+        "price": 25.00,
+        "image": "./assets/men/men-shirts(1).jpg",
+        "alt": "Featured product",
+        "discount": 10
+    },
+    {
+        "id": "home-3",
+        "name": "Kamemir Jeans",
+        "category": "men",
+        "price": 25.00,
+        "image": "./assets/men/men-jeans(1).jpg",
+        "alt": "Featured product",
+        "discount": 10
+    },
+    {
+        "id": "home-4",
+        "name": "Black Lace Up 100% Leather Classic Derby Shoes",
+        "category": "men",
+        "price": 25.00,
+        "image": "./assets/men/men-shoes(1).jpg",
+        "alt": "Featured product",
+        "discount": 10
+    },
+    {
+        "id": "men-jacket",
+        "name": "Black Leather Biker Jacket",
+        "category": "men",
+        "price": 89.00,
+        "image": "./assets/men/men-jacket.jpg",
+        "alt": "Classic black leather biker jacket",
+        "discount": 10
+    },
+    {
+        "id": "men-shirt",
+        "name": "Classic Cotton Polo Shirt",
+        "category": "men",
+        "price": 32.00,
+        "image": "./assets/men/men-shirt.jpg",
+        "alt": "Folded men's casual collared polo shirts",
+        "discount": 10
+    },
+    {
+        "id": "men-jeans",
+        "name": "Slim Fit Denim Jeans",
+        "category": "men",
+        "price": 48.00,
+        "image": "./assets/men/men-jeans.jpg",
+        "alt": "Folded men's slim fit denim jeans in blue and dark washes",
+        "discount": 10
+    },
+    {
+        "id": "men-shoes",
+        "name": "Red Flyknit Running Sneakers",
+        "category": "men",
+        "price": 75.00,
+        "image": "./assets/men/men-shoes.jpg",
+        "alt": "Red athletic knit running sneaker",
+        "discount": 10
+    },
+    {
+        "id": "women-dress",
+        "name": "Ivory Halter Maxi Dress",
+        "category": "women",
+        "price": 45.00,
+        "image": "./assets/women/women-dress.jpg",
+        "alt": "Ivory Halter Maxi Dress",
+        "discount": 10
+    },
+    {
+        "id": "women-shirt",
+        "name": "Sheer Puff-Sleeve Blouse",
+        "category": "women",
+        "price": 32.00,
+        "image": "./assets/women/women-shirt.jpg",
+        "alt": "Sheer Puff-Sleeve Blouse",
+        "discount": 10
+    },
+    {
+        "id": "women-jeans",
+        "name": "Patched Distressed Denim Jeans",
+        "category": "women",
+        "price": 48.00,
+        "image": "./assets/women/women-jeans.jpg",
+        "alt": "Patched Distressed Denim Jeans",
+        "discount": 10
+    },
+    {
+        "id": "women-shoes",
+        "name": "Floral Stiletto High Heels",
+        "category": "women",
+        "price": 65.00,
+        "image": "./assets/women/women-shoes.jpg",
+        "alt": "Floral Stiletto High Heels",
+        "discount": 10
+    },
+    {
+        "id": "kids-dress",
+        "name": "Kids' Floral Cotton Dress",
+        "category": "kids",
+        "price": 24.00,
+        "image": "./assets/kids/kid-dress.jpg",
+        "alt": "Kids' cream floral cotton dress",
+        "discount": 10
+    },
+    {
+        "id": "kids-shirt",
+        "name": "Kids' Plaid Flannel & Tee Set",
+        "category": "kids",
+        "price": 22.00,
+        "image": "./assets/kids/kid-shirt.jpg",
+        "alt": "Kids' plaid flannel overshirt and white cotton t-shirt",
+        "discount": 10
+    },
+    {
+        "id": "kids-jeans",
+        "name": "Kids' Light Grey Cargo Jeans",
+        "category": "kids",
+        "price": 28.00,
+        "image": "./assets/kids/kid-jeans.jpg",
+        "alt": "Kids' light grey denim cargo jeans",
+        "discount": 10
+    },
+    {
+        "id": "kids-shoes",
+        "name": "Kids' Tan Lace-Up Shoes",
+        "category": "kids",
+        "price": 30.00,
+        "image": "./assets/kids/kid-shoes.jpg",
+        "alt": "Kids' tan brown lace-up leather shoes",
+        "discount": 10
+    }
+]

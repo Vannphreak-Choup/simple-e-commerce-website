@@ -17,7 +17,7 @@
         <header>
             <div class="top-header">
                 <!-- website main logo -->
-                <a href="./index.html" class="logo">
+                <a href="./index.html" class="logo page-link">
                     <img src="./assets/Everthread Clothing Co. Logo(1).png" alt="everthread logo" id="logo-icon">
                 </a>
 
@@ -52,9 +52,9 @@
 
             <!-- navigation bar -->
             <nav class="nav-bars">
-                <a href="./women-page.html" class="nav-bar active">Women</a>
-                <a href="./men-page.html" class="nav-bar">Men</a>
-                <a href="./kid-page.html" class="nav-bar">Kids</a>
+                <a href="./women-page.html" class="nav-bar page-link">Women</a>
+                <a href="./men-page.html" class="nav-bar page-link">Men</a>
+                <a href="./kid-page.html" class="nav-bar page-link">Kids</a>
             </nav>
         </header>
 
@@ -82,65 +82,7 @@
                 <!-- trending title -->
                 <h2 class="trend-title">Trending now</h2>
                 <!-- trending container -->
-                <div class="product-grid" id="all-product">
-                    
-                    <div class="product">
-                        <div class="discount">
-                            <p>-10%</p>
-                        </div>
-                        <img src="./assets/women/women-dress.jpg" alt="Ivory Halter Maxi Dress">
-                        <div class="product-info">
-                            <p class="product-name">Ivory Halter Maxi Dress</p>
-                            <button class="heart" aria-label="Add to favorites">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
-                            <p class="price">45.00$</p>
-                        </div>
-                    </div>
-
-                    <div class="product">
-                        <div class="discount">
-                            <p>-10%</p>
-                        </div>
-                        <img src="./assets/women/women-shirt.jpg" alt="Sheer Puff-Sleeve Blouse">
-                        <div class="product-info">
-                            <p class="product-name">Sheer Puff-Sleeve Blouse</p>
-                            <button class="heart" aria-label="Add to favorites">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
-                            <p class="price">32.00$</p>
-                        </div>
-                    </div>
-
-                    <div class="product">
-                        <div class="discount">
-                            <p>-10%</p>
-                        </div>
-                        <img src="./assets/women/women-jeans.jpg" alt="Patched Distressed Denim Jeans">
-                        <div class="product-info">
-                            <p class="product-name">Patched Distressed Denim Jeans</p>
-                            <button class="heart" aria-label="Add to favorites">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
-                            <p class="price">48.00$</p>
-                        </div>
-                    </div>
-
-                    <div class="product">
-                        <div class="discount">
-                            <p>-10%</p>
-                        </div>
-                        <img src="./assets/women/women-shoes.jpg" alt="Floral Stiletto High Heels">
-                        <div class="product-info">
-                            <p class="product-name">Floral Stiletto High Heels</p>
-                            <button class="heart" aria-label="Add to favorites">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
-                            <p class="price">65.00$</p>
-                        </div>
-                    </div>
-                    
-                </div>
+                <div class="product-grid" id="all-product"></div>
             </div>
         </main>
         <footer>
@@ -215,6 +157,7 @@
             </div>
         </div>
 
+        <script src="./loadProduct.js"></script>
         <script src="./scripts.js"></script>
     </body>
 </html>

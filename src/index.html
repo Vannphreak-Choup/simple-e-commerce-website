@@ -17,7 +17,7 @@
         <header>
             <div class="top-header">
                 <!-- website main logo -->
-                <a href="./index.html" class="logo">
+                <a href="./index.html" class="logo page-link">
                     <img src="./assets/Everthread Clothing Co. Logo(1).png" alt="everthread logo" id="logo-icon">
                 </a>
 
@@ -52,9 +52,9 @@
 
             <!-- navigation bar -->
             <nav class="nav-bars">
-                <a href="./women-page.html" class="nav-bar">Women</a>
-                <a href="./men-page.html" class="nav-bar">Men</a>
-                <a href="./kid-page.html" class="nav-bar">Kids</a>
+                <a href="./women-page.html" class="nav-bar page-link">Women</a>
+                <a href="./men-page.html" class="nav-bar page-link">Men</a>
+                <a href="./kid-page.html" class="nav-bar page-link">Kids</a>
             </nav>
         </header>
 
@@ -82,65 +82,7 @@
                 <!-- trending title -->
                 <h2 class="trend-title">Trending now</h2>
                 <!-- trending container -->
-                <div class="product-grid">
-                    
-                    <div class="product">
-                        <div class="discount">
-                            <p>-10%</p>
-                        </div>
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-d0FRfEfqUe6m3p84uJjK0SKgnCfNGd_sLimDpqi0eYC6xKxhMVBPtVY&s=10" alt="">
-                        <div class="product-info">
-                            <p class="product-name">Product 1</p>
-                            <button class="heart" aria-label="Add to favorites">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
-                            <p class="price">25.00$</p>
-                        </div>
-                    </div>
-
-                    <div class="product">
-                        <div class="discount">
-                            <p>-10%</p>
-                        </div>
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ33XMEkfcp-rmWPrbssckCWEOL4AKLVcD8hmdyGtZrzRiJKPRt544B-4jU&s=10" alt="">
-                        <div class="product-info">
-                            <p class="product-name">Product 1</p>
-                            <button class="heart" aria-label="Add to favorites">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
-                            <p class="price">25.00$</p>
-                        </div>
-                    </div>
-
-                    <div class="product">
-                        <div class="discount">
-                            <p>-10%</p>
-                        </div>
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB4BSLXr9SNNPCKuQ-4Br1SoD9mUJGTjgEMs7SuJ6pjovI_V5Q5-sLu5Tf&s=10" alt="">
-                        <div class="product-info">
-                            <p class="product-name">Product 1</p>
-                            <button class="heart" aria-label="Add to favorites">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
-                            <p class="price">25.00$</p>
-                        </div>
-                    </div>
-
-                    <div class="product">
-                        <div class="discount">
-                            <p>-10%</p>
-                        </div>
-                        <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="">
-                        <div class="product-info">
-                            <p class="product-name">Product 1</p>
-                            <button class="heart" aria-label="Add to favorites">
-                                <i class="fa-regular fa-heart"></i>
-                            </button>
-                            <p class="price">25.00$</p>
-                        </div>
-                    </div>
-                    
-                </div>
+                <div class="product-grid" id="all-product"></div>
             </div>
         </main>
         <footer>
@@ -215,6 +157,7 @@
             </div>
         </div>
 
+        <script src="./loadProduct.js"></script>
         <script src="./scripts.js"></script>
     </body>
 </html>
