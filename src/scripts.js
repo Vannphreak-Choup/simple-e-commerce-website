@@ -1,20 +1,21 @@
 // click on heart to make it term red
-const heartButtons = document.querySelectorAll('.heart');
+const productGrid = document.querySelector('#all-product');
 
-heartButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-        const icon = button.querySelector('i');
-        const isLiked = button.classList.toggle('active');
+productGrid.addEventListener('click', (event) => {
+    const button = event.target.closest('.heart');
+    if (!button) return;
 
-        icon.classList.toggle('fa-regular', !isLiked);
-        icon.classList.toggle('fa-solid', isLiked);
+    const icon = button.querySelector('i');
+    const isLiked = button.classList.toggle('active');
 
-        button.setAttribute('aria-pressed', isLiked);
-        button.setAttribute(
-            'aria-label',
-            isLiked ? 'Remove from favorites' : 'Add to favorites'
-        );
-    });
+    icon.classList.toggle('fa-regular', !isLiked);
+    icon.classList.toggle('fa-solid', isLiked);
+
+    button.setAttribute('aria-pressed', isLiked);
+    button.setAttribute(
+        'aria-label',
+        isLiked ? 'Remove from favorites' : 'Add to favorites'
+    );
 });
 
 const cartContainer = document.querySelector('.cart-container');
